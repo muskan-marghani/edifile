@@ -1,0 +1,2425 @@
+ISA Segment Summary: Setup for the activity details
+Sender ID: 6123830000
+Receiver ID: 8411061009901
+Interchange Date: 250518
+Interchange Time: 0936
+Control Number: 000003371
+
+GS Segment Summary:   Particular Group Information
+Functional ID Code: PD , Product Activity Data
+Date: 20250518
+Time: 0936
+Group Control Number: 514
+
+ST Segment Summary:  Start of the whole message
+Transaction Set Identifier Code: 852, Product Activity Data
+File Number: None
+
+XQ Segment Summary:   When this report is for
+Transaction Handling Code : H , Notification Only
+Start Date : 20250511
+End Date : 20250517
+
+N9 Segment Summary:  Extra note or label
+Reference ID Qualifier: DP, Department Number
+Reference ID: 0561
+Custom Information: None
+Date: None
+Time: None
+Reference Identifier 1: None , None
+Reference Identifier 2: None , None
+Reference Identifier 3: None , None
+
+N1 Segment Summary:  Who/Where this report is about
+Entity Identifier Code: RL, Reporting Location
+Name: BELK
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 97
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 107
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 112
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 122
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 91.5
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 93.7
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 97.6
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 103.7
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 72
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 96
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 76.8
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 122
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 103.7
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 103.7
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 122
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 91.5
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 97.6
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 103.7
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 82.35
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 109.18
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 122
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 163
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 146.7
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 110
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 93.5
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 105
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 140
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 131.52
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 121
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 90.75
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 22
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 32
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 137
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 147
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 99.96
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 124.95
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 147
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 122
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 103.7
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 122
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 150
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 112.5
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 127.5
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 150
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 152
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 114
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 91.2
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 116
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 130
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 145
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 123.25
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 120
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 136
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 144
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 150
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 160
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 109.92
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 150
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 96
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 61.2
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 71.6
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 76.8
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 81.6
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 96
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 125
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 106.25
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 100
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 155
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 160
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 160
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 103
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 118
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 103
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 154
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 130.9
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 139
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 118.15
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 170
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 144.5
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 114
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 85.5
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 91.2
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 102.6
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 114
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 130
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 145
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 71.37
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 108.75
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 145
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 114
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 145
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 126
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 100.8
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 147
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 158
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 114
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 152
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 172
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 106
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 84.8
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 90.1
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 102
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 121
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 136
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 115.6
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 136
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 129
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 104.65
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 129
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 120
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 130
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 135
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 101.25
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 114.75
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 135
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 165
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 123.75
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 140.25
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 159.09
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 165
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 140.25
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 159.09
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 114
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 91.2
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 89.95
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 114
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 145
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 130.5
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 108.75
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 123.25
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 145
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 159
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 159
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 130
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 88.4
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 110.5
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 130
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 145
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 130.5
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 145
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 148
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 140.15
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 150
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 117.46
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 120
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 136
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 170
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 127.51
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 126
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 128
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 108.8
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 128
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 104
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 130
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 110.5
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 69
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 99
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 158
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 118.5
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 121.9
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 134.3
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 148
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 125.8
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 127
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 95.25
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 120
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 130
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 135
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 150
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 150
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 81
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 108
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 135
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 101.25
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 135
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 47
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 45
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 37.1
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 120
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 129
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 162
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 172
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 106.2
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 146.2
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 172
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 146.2
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 153
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 122.4
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 147.3
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 114.75
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 153
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 122.4
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 130
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 97.5
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 167
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 100.2
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 125.25
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 140
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 175
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 122.5
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 111.56
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 131.25
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 133.75
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 148.75
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 175
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 169
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 159.37
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 180
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 98
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 153
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 114.75
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 104
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 120
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 130
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 97.5
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 110.5
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 130
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 103.7
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 139
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 111.2
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 115.9
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 125.1
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 104.25
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 110.38
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 118.15
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 139
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 111.2
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 103.15
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 162
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 121.5
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 126
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 100.8
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 100
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 110
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 115
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 122
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 125
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 93.75
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 106.25
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 125
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 150
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 112.5
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 122.5
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 127.5
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 142.29
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 148.98
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 50
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 115
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 97.75
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 147
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 110.25
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 139.65
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 70
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 59.5
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 70
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 141
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 105.75
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 136
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 160
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 170
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 108.8
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 127.5
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 144.5
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 108.37
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 170
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 144.5
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 141
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 119.85
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 133.32
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 134.91
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 141
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 102
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 147
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 117.6
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 110.25
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 124.95
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 92
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 105
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 115
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 73.31
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 115
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 123
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 103.7
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 103.7
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 140
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 175
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 131.25
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 148.75
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 175
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 108
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 144
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 107.4
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 122.4
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 97.92
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 108.01
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 144
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 96
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 128
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 108.8
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 153
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 163
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 130.4
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 108.58
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 117.36
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 122.25
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 128
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 160
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 129
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 172
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 146.2
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 136.89
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 168.26
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 145
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 125
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 125
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 122
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 97.6
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 103.7
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 91.5
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 147
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 110.25
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 115
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 86.25
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 147
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 172
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 108
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 134
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 144
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 102.4
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 119.8
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 144
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 175
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 131.25
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 148.75
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 175
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 163
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 138.55
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 163
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 128
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 108.8
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 120
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 154
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 115.5
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 123.2
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 130.9
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 154
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 145
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 155
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 137.6
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 104
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 130
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 97.5
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 144
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 149
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 119.2
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 142
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 162
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 121.5
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 127.7
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 129.6
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 137.7
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 122.69
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 154.53
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 162
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 119.6
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 129.6
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 108.86
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 135
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 153
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 180
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 115.2
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 180
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 182
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 104.7
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 136.5
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 145.6
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 154.7
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 172.9
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 123.76
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 131.36
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 138.32
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 142
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 182
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 145.6
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 154.7
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 65
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 70
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 59.5
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 122
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 103.7
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 72
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 91
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 96
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 81.6
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 72.01
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 96
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 52
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 41.7
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 44.2
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 170
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 108.8
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 74
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 93
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 109
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 119
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 124
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 99.2
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 105.4
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 117.8
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 93.01
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 124
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 99.2
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 117.8
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 117
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 120
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 130
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 97.5
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 108.4
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 110.5
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 99.45
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 104
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 130
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 126
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 146
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 109.5
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 116.8
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 124.1
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 116.8
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 70
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 120
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 120
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 121
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 134
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 113.9
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 134
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 164
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 131.2
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 131.2
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 131
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 136
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 160
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 129.71
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 128
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 147
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 124.95
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 147
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 155
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 180
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 155
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 121.75
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 131.75
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 155
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 133
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 105
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 112
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 125
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 135
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 140
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 160
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 175
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 148.75
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 140
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 148.75
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 174
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 130.5
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 147.9
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 174
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 184
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 184
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 125
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 130
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 81.9
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 110.5
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 169
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 135.2
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 126.75
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 133.65
+
+CTP Segment Summary:  Pricing details
+Customer Type: , Unknown
+Price Type: RTL, Retail Price
+Price: 143.65

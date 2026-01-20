@@ -1,0 +1,14 @@
+product_id        8.435415e+12
+store_id          8.880000e+02
+sold qty          1.000000e+00
+Sale Price        1.460000e+02
+Revenue           1.460000e+02
+rtn qty           1.000000e+00
+Capital Return    1.168000e+02
+Net Quantity      0.000000e+00
+qty 4             0.000000e+00
+qty 24            0.000000e+00
+difference        0.000000e+00
+avg inv           0.000000e+00
+turnover                   NaN
+Name: 22836, dtype: float64
